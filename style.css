@@ -1,0 +1,35 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'roboto',sans-serif;
+    color: black;
+    display: flex;
+    align-items: center;
+    justify-content:center;
+    height: 100vh;
+    overflow: hidden;
+    margin: 0;
+}
+
+.counter-container{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    margin: 30px 50px;
+
+}
+.counter-container i{
+    font-size: 150px;
+}
+.counter{
+    font-size: 80px;
+    margin-top: 10px;
+}
+@media(max-width:580px){
+    body{
+        flex-direction: column;
+    }
+}
